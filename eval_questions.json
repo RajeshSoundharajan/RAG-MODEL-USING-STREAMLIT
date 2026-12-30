@@ -1,0 +1,35 @@
+
+[
+  {
+    "question": "What is RAG?",
+    "expected_keywords": ["retrieval", "generation"]
+  },
+  {
+    "question": "What is a vector embedding?",
+    "expected_keywords": ["vector"]
+  },
+  {
+    "question": "What is cosine similarity?",
+    "expected_keywords": ["similarity"]
+  },
+  {
+    "question": "Why do we split documents into chunks?",
+    "expected_keywords": ["chunks"]
+  },
+  {
+    "question": "What is a language model?",
+    "expected_keywords": ["language"]
+  },
+  {
+    "question": "What is a chatbot?",
+    "expected_keywords": ["chatbot"]
+  },
+  {
+    "question": "Why is context important in RAG?",
+    "expected_keywords": ["context"]
+  },
+  {
+    "question": "What is an embedding model?",
+    "expected_keywords": ["embedding"]
+  }
+]
